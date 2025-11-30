@@ -1,0 +1,6 @@
+Makanan|Nasi Goreng|25000.00|nasi
+Makanan|Mie Ayam|20000.00|mie
+Minuman|Es Teh|8000.00|non-kopi
+Minuman|Kopi Susu|12000.00|kopi
+Diskon|Diskon 10% untuk total >= 100k|0.1000|100000.00
+Makanan|Ayam Bakar|20000.00|ayam
